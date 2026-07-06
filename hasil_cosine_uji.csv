@@ -1,0 +1,337 @@
+ID_SISWA,SPLIT,KATEGORI_DATA,KATEGORI,MATERI,KOMPONEN,FILE_SISWA,FILE_GURU,SKOR
+S024,uji,benar,Abjad,A,-,S024_Abjad_A.npy,G01_Abjad_A.npy,0.9539
+S024,uji,benar,Abjad,B,-,S024_Abjad_B.npy,G01_Abjad_B.npy,0.8403
+S024,uji,benar,Abjad,C,-,S024_Abjad_C.npy,G01_Abjad_C.npy,0.9244
+S024,uji,benar,Abjad,D,-,S024_Abjad_D.npy,G01_Abjad_D.npy,0.9245
+S024,uji,benar,Abjad,E,-,S024_Abjad_E.npy,G01_Abjad_E.npy,0.9623
+S024,uji,benar,Abjad,F,-,S024_Abjad_F.npy,G01_Abjad_F.npy,0.9702
+S024,uji,benar,Abjad,G,-,S024_Abjad_G.npy,G01_Abjad_G.npy,0.9267
+S024,uji,benar,Abjad,H,-,S024_Abjad_H.npy,G01_Abjad_H.npy,0.8482
+S024,uji,benar,Abjad,I,-,S024_Abjad_I.npy,G01_Abjad_I.npy,0.8725
+S024,uji,benar,Abjad,J,-,S024_Abjad_J.npy,G01_Abjad_J.npy,0.902
+S024,uji,benar,Abjad,K,-,S024_Abjad_K.npy,G01_Abjad_K.npy,0.954
+S024,uji,benar,Abjad,L,-,S024_Abjad_L.npy,G01_Abjad_L.npy,0.8317
+S024,uji,benar,Abjad,M,-,S024_Abjad_M.npy,G01_Abjad_M.npy,0.9632
+S024,uji,benar,Abjad,N,-,S024_Abjad_N.npy,G01_Abjad_N.npy,0.9615
+S024,uji,benar,Abjad,O,-,S024_Abjad_O.npy,G01_Abjad_O.npy,0.9181
+S024,uji,benar,Abjad,P,-,S024_Abjad_P.npy,G01_Abjad_P.npy,0.9401
+S024,uji,benar,Abjad,Q,-,S024_Abjad_Q.npy,G01_Abjad_Q.npy,0.9653
+S024,uji,benar,Abjad,R,-,S024_Abjad_R.npy,G01_Abjad_R.npy,0.9457
+S024,uji,benar,Abjad,S,-,S024_Abjad_S.npy,G01_Abjad_S.npy,0.9633
+S024,uji,benar,Abjad,T,-,S024_Abjad_T.npy,G01_Abjad_T.npy,0.9379
+S024,uji,benar,Abjad,U,-,S024_Abjad_U.npy,G01_Abjad_U.npy,0.9563
+S024,uji,benar,Abjad,V,-,S024_Abjad_V.npy,G01_Abjad_V.npy,0.955
+S024,uji,benar,Abjad,W,-,S024_Abjad_W.npy,G01_Abjad_W.npy,0.8885
+S024,uji,benar,Abjad,X,-,S024_Abjad_X.npy,G01_Abjad_X.npy,0.9094
+S024,uji,benar,Abjad,Y,-,S024_Abjad_Y.npy,G01_Abjad_Y.npy,0.9116
+S024,uji,benar,Abjad,Z,-,S024_Abjad_Z.npy,G01_Abjad_Z.npy,0.9468
+S025,uji,benar,Abjad,A,-,S025_Abjad_A.npy,G01_Abjad_A.npy,0.9672
+S025,uji,benar,Abjad,B,-,S025_Abjad_B.npy,G01_Abjad_B.npy,0.8547
+S025,uji,benar,Abjad,C,-,S025_Abjad_C.npy,G01_Abjad_C.npy,0.9643
+S025,uji,benar,Abjad,D,-,S025_Abjad_D.npy,G01_Abjad_D.npy,0.9715
+S025,uji,benar,Abjad,E,-,S025_Abjad_E.npy,G01_Abjad_E.npy,0.9733
+S025,uji,benar,Abjad,F,-,S025_Abjad_F.npy,G01_Abjad_F.npy,0.9651
+S025,uji,benar,Abjad,G,-,S025_Abjad_G.npy,G01_Abjad_G.npy,0.9573
+S025,uji,benar,Abjad,H,-,S025_Abjad_H.npy,G01_Abjad_H.npy,0.9671
+S025,uji,benar,Abjad,I,-,S025_Abjad_I.npy,G01_Abjad_I.npy,0.952
+S025,uji,benar,Abjad,J,-,S025_Abjad_J.npy,G01_Abjad_J.npy,0.8946
+S025,uji,benar,Abjad,K,-,S025_Abjad_K.npy,G01_Abjad_K.npy,0.9628
+S025,uji,benar,Abjad,L,-,S025_Abjad_L.npy,G01_Abjad_L.npy,0.8143
+S025,uji,benar,Abjad,M,-,S025_Abjad_M.npy,G01_Abjad_M.npy,0.9608
+S025,uji,benar,Abjad,N,-,S025_Abjad_N.npy,G01_Abjad_N.npy,0.8569
+S025,uji,benar,Abjad,O,-,S025_Abjad_O.npy,G01_Abjad_O.npy,0.9446
+S025,uji,benar,Abjad,P,-,S025_Abjad_P.npy,G01_Abjad_P.npy,0.9591
+S025,uji,benar,Abjad,Q,-,S025_Abjad_Q.npy,G01_Abjad_Q.npy,0.9484
+S025,uji,benar,Abjad,R,-,S025_Abjad_R.npy,G01_Abjad_R.npy,0.9572
+S025,uji,benar,Abjad,S,-,S025_Abjad_S.npy,G01_Abjad_S.npy,0.9117
+S025,uji,benar,Abjad,T,-,S025_Abjad_T.npy,G01_Abjad_T.npy,0.8936
+S025,uji,benar,Abjad,U,-,S025_Abjad_U.npy,G01_Abjad_U.npy,0.8999
+S025,uji,benar,Abjad,V,-,S025_Abjad_V.npy,G01_Abjad_V.npy,0.9475
+S025,uji,benar,Abjad,W,-,S025_Abjad_W.npy,G01_Abjad_W.npy,0.8799
+S025,uji,benar,Abjad,X,-,S025_Abjad_X.npy,G01_Abjad_X.npy,0.9479
+S025,uji,benar,Abjad,Y,-,S025_Abjad_Y.npy,G01_Abjad_Y.npy,0.8815
+S025,uji,benar,Abjad,Z,-,S025_Abjad_Z.npy,G01_Abjad_Z.npy,0.9458
+S024,uji,benar,Suku Kata,BA,-,S024_Konsonan_BA.npy,G01_Konsonan_BA.npy,0.9703
+S024,uji,benar,Suku Kata,BE,-,S024_Konsonan_BE.npy,G01_Konsonan_BE.npy,0.9504
+S024,uji,benar,Suku Kata,BI,-,S024_Konsonan_BI.npy,G01_Konsonan_BI.npy,0.9664
+S024,uji,benar,Suku Kata,BO,-,S024_Konsonan_BO.npy,G01_Konsonan_BO.npy,0.9595
+S024,uji,benar,Suku Kata,BU,-,S024_Konsonan_BU.npy,G01_Konsonan_BU.npy,0.9653
+S024,uji,benar,Suku Kata,CA,-,S024_Konsonan_CA.npy,G01_Konsonan_CA.npy,0.9589
+S024,uji,benar,Suku Kata,CE,-,S024_Konsonan_CE.npy,G01_Konsonan_CE.npy,0.9644
+S024,uji,benar,Suku Kata,CI,-,S024_Konsonan_CI.npy,G01_Konsonan_CI.npy,0.9439
+S024,uji,benar,Suku Kata,CO,-,S024_Konsonan_CO.npy,G01_Konsonan_CO.npy,0.9649
+S024,uji,benar,Suku Kata,CU,-,S024_Konsonan_CU.npy,G01_Konsonan_CU.npy,0.9626
+S024,uji,benar,Suku Kata,DA,-,S024_Konsonan_DA.npy,G01_Konsonan_DA.npy,0.9654
+S024,uji,benar,Suku Kata,DE,-,S024_Konsonan_DE.npy,G01_Konsonan_DE.npy,0.9608
+S024,uji,benar,Suku Kata,DI,-,S024_Konsonan_DI.npy,G01_Konsonan_DI.npy,0.9671
+S024,uji,benar,Suku Kata,DO,-,S024_Konsonan_DO.npy,G01_Konsonan_DO.npy,0.9559
+S024,uji,benar,Suku Kata,DU,-,S024_Konsonan_DU.npy,G01_Konsonan_DU.npy,0.9636
+S024,uji,benar,Suku Kata,FA,-,S024_Konsonan_FA.npy,G01_Konsonan_FA.npy,0.9403
+S024,uji,benar,Suku Kata,FE,-,S024_Konsonan_FE.npy,G01_Konsonan_FE.npy,0.9572
+S024,uji,benar,Suku Kata,FI,-,S024_Konsonan_FI.npy,G01_Konsonan_FI.npy,0.9421
+S024,uji,benar,Suku Kata,FO,-,S024_Konsonan_FO.npy,G01_Konsonan_FO.npy,0.9446
+S024,uji,benar,Suku Kata,FU,-,S024_Konsonan_FU.npy,G01_Konsonan_FU.npy,0.9393
+S024,uji,benar,Suku Kata,GA,-,S024_Konsonan_GA.npy,G01_Konsonan_GA.npy,0.9624
+S024,uji,benar,Suku Kata,GE,-,S024_Konsonan_GE.npy,G01_Konsonan_GE.npy,0.9641
+S024,uji,benar,Suku Kata,GI,-,S024_Konsonan_GI.npy,G01_Konsonan_GI.npy,0.9571
+S024,uji,benar,Suku Kata,GO,-,S024_Konsonan_GO.npy,G01_Konsonan_GO.npy,0.9621
+S024,uji,benar,Suku Kata,GU,-,S024_Konsonan_GU.npy,G01_Konsonan_GU.npy,0.9463
+S024,uji,benar,Suku Kata,HA,-,S024_Konsonan_HA.npy,G01_Konsonan_HA.npy,0.9475
+S024,uji,benar,Suku Kata,HE,-,S024_Konsonan_HE.npy,G01_Konsonan_HE.npy,0.9442
+S024,uji,benar,Suku Kata,HI,-,S024_Konsonan_HI.npy,G01_Konsonan_HI.npy,0.9307
+S024,uji,benar,Suku Kata,HO,-,S024_Konsonan_HO.npy,G01_Konsonan_HO.npy,0.9647
+S024,uji,benar,Suku Kata,HU,-,S024_Konsonan_HU.npy,G01_Konsonan_HU.npy,0.9461
+S024,uji,benar,Suku Kata,JA,-,S024_Konsonan_JA.npy,G01_Konsonan_JA.npy,0.9642
+S024,uji,benar,Suku Kata,JE,-,S024_Konsonan_JE.npy,G01_Konsonan_JE.npy,0.961
+S024,uji,benar,Suku Kata,JI,-,S024_Konsonan_JI.npy,G01_Konsonan_JI.npy,0.9424
+S024,uji,benar,Suku Kata,JO,-,S024_Konsonan_JO.npy,G01_Konsonan_JO.npy,0.9517
+S024,uji,benar,Suku Kata,JU,-,S024_Konsonan_JU.npy,G01_Konsonan_JU.npy,0.9645
+S024,uji,benar,Suku Kata,KA,-,S024_Konsonan_KA.npy,G01_Konsonan_KA.npy,0.9615
+S024,uji,benar,Suku Kata,KE,-,S024_Konsonan_KE.npy,G01_Konsonan_KE.npy,0.9516
+S024,uji,benar,Suku Kata,KI,-,S024_Konsonan_KI.npy,G01_Konsonan_KI.npy,0.9263
+S024,uji,benar,Suku Kata,KO,-,S024_Konsonan_KO.npy,G01_Konsonan_KO.npy,0.9513
+S024,uji,benar,Suku Kata,KU,-,S024_Konsonan_KU.npy,G01_Konsonan_KU.npy,0.9534
+S024,uji,benar,Suku Kata,LA,-,S024_Konsonan_LA.npy,G01_Konsonan_LA.npy,0.9424
+S024,uji,benar,Suku Kata,LE,-,S024_Konsonan_LE.npy,G01_Konsonan_LE.npy,0.7488
+S024,uji,benar,Suku Kata,LI,-,S024_Konsonan_LI.npy,G01_Konsonan_LI.npy,0.903
+S024,uji,benar,Suku Kata,LO,-,S024_Konsonan_LO.npy,G01_Konsonan_LO.npy,0.9402
+S024,uji,benar,Suku Kata,LU,-,S024_Konsonan_LU.npy,G01_Konsonan_LU.npy,0.7559
+S024,uji,benar,Suku Kata,MA,-,S024_Konsonan_MA.npy,G01_Konsonan_MA.npy,0.9613
+S024,uji,benar,Suku Kata,ME,-,S024_Konsonan_ME.npy,G01_Konsonan_ME.npy,0.7919
+S024,uji,benar,Suku Kata,MI,-,S024_Konsonan_MI.npy,G01_Konsonan_MI.npy,0.8658
+S024,uji,benar,Suku Kata,MO,-,S024_Konsonan_MO.npy,G01_Konsonan_MO.npy,0.9453
+S024,uji,benar,Suku Kata,MU,-,S024_Konsonan_MU.npy,G01_Konsonan_MU.npy,0.7707
+S024,uji,benar,Suku Kata,NA,-,S024_Konsonan_NA.npy,G01_Konsonan_NA.npy,0.9164
+S024,uji,benar,Suku Kata,NE,-,S024_Konsonan_NE.npy,G01_Konsonan_NE.npy,0.9068
+S024,uji,benar,Suku Kata,NI,-,S024_Konsonan_NI.npy,G01_Konsonan_NI.npy,0.8381
+S024,uji,benar,Suku Kata,NO,-,S024_Konsonan_NO.npy,G01_Konsonan_NO.npy,0.9563
+S024,uji,benar,Suku Kata,NU,-,S024_Konsonan_NU.npy,G01_Konsonan_NU.npy,0.9075
+S024,uji,benar,Suku Kata,PA,-,S024_Konsonan_PA.npy,G01_Konsonan_PA.npy,0.9567
+S024,uji,benar,Suku Kata,PE,-,S024_Konsonan_PE.npy,G01_Konsonan_PE.npy,0.9512
+S024,uji,benar,Suku Kata,PI,-,S024_Konsonan_PI.npy,G01_Konsonan_PI.npy,0.9594
+S024,uji,benar,Suku Kata,PO,-,S024_Konsonan_PO.npy,G01_Konsonan_PO.npy,0.9406
+S024,uji,benar,Suku Kata,PU,-,S024_Konsonan_PU.npy,G01_Konsonan_PU.npy,0.9325
+S024,uji,benar,Suku Kata,RA,-,S024_Konsonan_RA.npy,G01_Konsonan_RA.npy,0.8767
+S024,uji,benar,Suku Kata,RE,-,S024_Konsonan_RE.npy,G01_Konsonan_RE.npy,0.7833
+S024,uji,benar,Suku Kata,RI,-,S024_Konsonan_RI.npy,G01_Konsonan_RI.npy,0.8335
+S024,uji,benar,Suku Kata,RO,-,S024_Konsonan_RO.npy,G01_Konsonan_RO.npy,0.9298
+S024,uji,benar,Suku Kata,RU,-,S024_Konsonan_RU.npy,G01_Konsonan_RU.npy,0.7697
+S024,uji,benar,Suku Kata,SA,-,S024_Konsonan_SA.npy,G01_Konsonan_SA.npy,0.8904
+S024,uji,benar,Suku Kata,SE,-,S024_Konsonan_SE.npy,G01_Konsonan_SE.npy,0.8595
+S024,uji,benar,Suku Kata,SI,-,S024_Konsonan_SI.npy,G01_Konsonan_SI.npy,0.8926
+S024,uji,benar,Suku Kata,SO,-,S024_Konsonan_SO.npy,G01_Konsonan_SO.npy,0.9193
+S024,uji,benar,Suku Kata,SU,-,S024_Konsonan_SU.npy,G01_Konsonan_SU.npy,0.9436
+S024,uji,benar,Suku Kata,TA,-,S024_Konsonan_TA.npy,G01_Konsonan_TA.npy,0.9207
+S024,uji,benar,Suku Kata,TE,-,S024_Konsonan_TE.npy,G01_Konsonan_TE.npy,0.9396
+S024,uji,benar,Suku Kata,TI,-,S024_Konsonan_TI.npy,G01_Konsonan_TI.npy,0.9243
+S024,uji,benar,Suku Kata,TO,-,S024_Konsonan_TO.npy,G01_Konsonan_TO.npy,0.952
+S024,uji,benar,Suku Kata,TU,-,S024_Konsonan_TU.npy,G01_Konsonan_TU.npy,0.9551
+S024,uji,benar,Suku Kata,WA,-,S024_Konsonan_WA.npy,G01_Konsonan_WA.npy,0.9355
+S024,uji,benar,Suku Kata,WE,-,S024_Konsonan_WE.npy,G01_Konsonan_WE.npy,0.8519
+S024,uji,benar,Suku Kata,WI,-,S024_Konsonan_WI.npy,G01_Konsonan_WI.npy,0.8909
+S024,uji,benar,Suku Kata,WO,-,S024_Konsonan_WO.npy,G01_Konsonan_WO.npy,0.9378
+S024,uji,benar,Suku Kata,WU,-,S024_Konsonan_WU.npy,G01_Konsonan_WU.npy,0.9141
+S024,uji,benar,Suku Kata,YA,-,S024_Konsonan_YA.npy,G01_Konsonan_YA.npy,0.9338
+S024,uji,benar,Suku Kata,YE,-,S024_Konsonan_YE.npy,G01_Konsonan_YE.npy,0.8198
+S024,uji,benar,Suku Kata,YI,-,S024_Konsonan_YI.npy,G01_Konsonan_YI.npy,0.8105
+S024,uji,benar,Suku Kata,YO,-,S024_Konsonan_YO.npy,G01_Konsonan_YO.npy,0.9024
+S024,uji,benar,Suku Kata,YU,-,S024_Konsonan_YU.npy,G01_Konsonan_YU.npy,0.8081
+S024,uji,benar,Suku Kata,ZA,-,S024_Konsonan_ZA.npy,G01_Konsonan_ZA.npy,0.7918
+S024,uji,benar,Suku Kata,ZE,-,S024_Konsonan_ZE.npy,G01_Konsonan_ZE.npy,0.896
+S024,uji,benar,Suku Kata,ZI,-,S024_Konsonan_ZI.npy,G01_Konsonan_ZI.npy,0.9406
+S024,uji,benar,Suku Kata,ZO,-,S024_Konsonan_ZO.npy,G01_Konsonan_ZO.npy,0.8693
+S024,uji,benar,Suku Kata,ZU,-,S024_Konsonan_ZU.npy,G01_Konsonan_ZU.npy,0.871
+S025,uji,benar,Suku Kata,BA,-,S025_Konsonan_BA.npy,G01_Konsonan_BA.npy,0.9586
+S025,uji,benar,Suku Kata,BE,-,S025_Konsonan_BE.npy,G01_Konsonan_BE.npy,0.9593
+S025,uji,benar,Suku Kata,BI,-,S025_Konsonan_BI.npy,G01_Konsonan_BI.npy,0.9734
+S025,uji,benar,Suku Kata,BO,-,S025_Konsonan_BO.npy,G01_Konsonan_BO.npy,0.9665
+S025,uji,benar,Suku Kata,BU,-,S025_Konsonan_BU.npy,G01_Konsonan_BU.npy,0.9532
+S025,uji,benar,Suku Kata,CA,-,S025_Konsonan_CA.npy,G01_Konsonan_CA.npy,0.9618
+S025,uji,benar,Suku Kata,CE,-,S025_Konsonan_CE.npy,G01_Konsonan_CE.npy,0.9631
+S025,uji,benar,Suku Kata,CI,-,S025_Konsonan_CI.npy,G01_Konsonan_CI.npy,0.9694
+S025,uji,benar,Suku Kata,CO,-,S025_Konsonan_CO.npy,G01_Konsonan_CO.npy,0.9644
+S025,uji,benar,Suku Kata,CU,-,S025_Konsonan_CU.npy,G01_Konsonan_CU.npy,0.9582
+S025,uji,benar,Suku Kata,DA,-,S025_Konsonan_DA.npy,G01_Konsonan_DA.npy,0.9662
+S025,uji,benar,Suku Kata,DE,-,S025_Konsonan_DE.npy,G01_Konsonan_DE.npy,0.9543
+S025,uji,benar,Suku Kata,DI,-,S025_Konsonan_DI.npy,G01_Konsonan_DI.npy,0.9657
+S025,uji,benar,Suku Kata,DO,-,S025_Konsonan_DO.npy,G01_Konsonan_DO.npy,0.9485
+S025,uji,benar,Suku Kata,DU,-,S025_Konsonan_DU.npy,G01_Konsonan_DU.npy,0.9581
+S025,uji,benar,Suku Kata,FA,-,S025_Konsonan_FA.npy,G01_Konsonan_FA.npy,0.8695
+S025,uji,benar,Suku Kata,FE,-,S025_Konsonan_FE.npy,G01_Konsonan_FE.npy,0.9184
+S025,uji,benar,Suku Kata,FI,-,S025_Konsonan_FI.npy,G01_Konsonan_FI.npy,0.9333
+S025,uji,benar,Suku Kata,FO,-,S025_Konsonan_FO.npy,G01_Konsonan_FO.npy,0.9121
+S025,uji,benar,Suku Kata,FU,-,S025_Konsonan_FU.npy,G01_Konsonan_FU.npy,0.9289
+S025,uji,benar,Suku Kata,GA,-,S025_Konsonan_GA.npy,G01_Konsonan_GA.npy,0.9603
+S025,uji,benar,Suku Kata,GE,-,S025_Konsonan_GE.npy,G01_Konsonan_GE.npy,0.9607
+S025,uji,benar,Suku Kata,GI,-,S025_Konsonan_GI.npy,G01_Konsonan_GI.npy,0.9628
+S025,uji,benar,Suku Kata,GO,-,S025_Konsonan_GO.npy,G01_Konsonan_GO.npy,0.9553
+S025,uji,benar,Suku Kata,GU,-,S025_Konsonan_GU.npy,G01_Konsonan_GU.npy,0.9401
+S025,uji,benar,Suku Kata,HA,-,S025_Konsonan_HA.npy,G01_Konsonan_HA.npy,0.8542
+S025,uji,benar,Suku Kata,HE,-,S025_Konsonan_HE.npy,G01_Konsonan_HE.npy,0.9124
+S025,uji,benar,Suku Kata,HI,-,S025_Konsonan_HI.npy,G01_Konsonan_HI.npy,0.8527
+S025,uji,benar,Suku Kata,HO,-,S025_Konsonan_HO.npy,G01_Konsonan_HO.npy,0.9594
+S025,uji,benar,Suku Kata,HU,-,S025_Konsonan_HU.npy,G01_Konsonan_HU.npy,0.8
+S025,uji,benar,Suku Kata,JA,-,S025_Konsonan_JA.npy,G01_Konsonan_JA.npy,0.9444
+S025,uji,benar,Suku Kata,JE,-,S025_Konsonan_JE.npy,G01_Konsonan_JE.npy,0.9494
+S025,uji,benar,Suku Kata,JI,-,S025_Konsonan_JI.npy,G01_Konsonan_JI.npy,0.9569
+S025,uji,benar,Suku Kata,JO,-,S025_Konsonan_JO.npy,G01_Konsonan_JO.npy,0.9583
+S025,uji,benar,Suku Kata,JU,-,S025_Konsonan_JU.npy,G01_Konsonan_JU.npy,0.9645
+S025,uji,benar,Suku Kata,KA,-,S025_Konsonan_KA.npy,G01_Konsonan_KA.npy,0.9518
+S025,uji,benar,Suku Kata,KE,-,S025_Konsonan_KE.npy,G01_Konsonan_KE.npy,0.9484
+S025,uji,benar,Suku Kata,KI,-,S025_Konsonan_KI.npy,G01_Konsonan_KI.npy,0.9395
+S025,uji,benar,Suku Kata,KO,-,S025_Konsonan_KO.npy,G01_Konsonan_KO.npy,0.9622
+S025,uji,benar,Suku Kata,KU,-,S025_Konsonan_KU.npy,G01_Konsonan_KU.npy,0.9358
+S025,uji,benar,Suku Kata,LA,-,S025_Konsonan_LA.npy,G01_Konsonan_LA.npy,0.9615
+S025,uji,benar,Suku Kata,LE,-,S025_Konsonan_LE.npy,G01_Konsonan_LE.npy,0.9428
+S025,uji,benar,Suku Kata,LI,-,S025_Konsonan_LI.npy,G01_Konsonan_LI.npy,0.9504
+S025,uji,benar,Suku Kata,LO,-,S025_Konsonan_LO.npy,G01_Konsonan_LO.npy,0.9592
+S025,uji,benar,Suku Kata,LU,-,S025_Konsonan_LU.npy,G01_Konsonan_LU.npy,0.9614
+S025,uji,benar,Suku Kata,MA,-,S025_Konsonan_MA.npy,G01_Konsonan_MA.npy,0.9453
+S025,uji,benar,Suku Kata,ME,-,S025_Konsonan_ME.npy,G01_Konsonan_ME.npy,0.8106
+S025,uji,benar,Suku Kata,MI,-,S025_Konsonan_MI.npy,G01_Konsonan_MI.npy,0.8152
+S025,uji,benar,Suku Kata,MO,-,S025_Konsonan_MO.npy,G01_Konsonan_MO.npy,0.9603
+S025,uji,benar,Suku Kata,MU,-,S025_Konsonan_MU.npy,G01_Konsonan_MU.npy,0.818
+S025,uji,benar,Suku Kata,NA,-,S025_Konsonan_NA.npy,G01_Konsonan_NA.npy,0.9029
+S025,uji,benar,Suku Kata,NE,-,S025_Konsonan_NE.npy,G01_Konsonan_NE.npy,0.874
+S025,uji,benar,Suku Kata,NI,-,S025_Konsonan_NI.npy,G01_Konsonan_NI.npy,0.9671
+S025,uji,benar,Suku Kata,NO,-,S025_Konsonan_NO.npy,G01_Konsonan_NO.npy,0.9513
+S025,uji,benar,Suku Kata,NU,-,S025_Konsonan_NU.npy,G01_Konsonan_NU.npy,0.8419
+S025,uji,benar,Suku Kata,PA,-,S025_Konsonan_PA.npy,G01_Konsonan_PA.npy,0.9564
+S025,uji,benar,Suku Kata,PE,-,S025_Konsonan_PE.npy,G01_Konsonan_PE.npy,0.9276
+S025,uji,benar,Suku Kata,PI,-,S025_Konsonan_PI.npy,G01_Konsonan_PI.npy,0.943
+S025,uji,benar,Suku Kata,PO,-,S025_Konsonan_PO.npy,G01_Konsonan_PO.npy,0.9528
+S025,uji,benar,Suku Kata,PU,-,S025_Konsonan_PU.npy,G01_Konsonan_PU.npy,0.9056
+S025,uji,benar,Suku Kata,RA,-,S025_Konsonan_RA.npy,G01_Konsonan_RA.npy,0.8985
+S025,uji,benar,Suku Kata,RE,-,S025_Konsonan_RE.npy,G01_Konsonan_RE.npy,0.8144
+S025,uji,benar,Suku Kata,RI,-,S025_Konsonan_RI.npy,G01_Konsonan_RI.npy,0.793
+S025,uji,benar,Suku Kata,RO,-,S025_Konsonan_RO.npy,G01_Konsonan_RO.npy,0.9571
+S025,uji,benar,Suku Kata,RU,-,S025_Konsonan_RU.npy,G01_Konsonan_RU.npy,0.8724
+S025,uji,benar,Suku Kata,SA,-,S025_Konsonan_SA.npy,G01_Konsonan_SA.npy,0.7787
+S025,uji,benar,Suku Kata,SE,-,S025_Konsonan_SE.npy,G01_Konsonan_SE.npy,0.7724
+S025,uji,benar,Suku Kata,SI,-,S025_Konsonan_SI.npy,G01_Konsonan_SI.npy,0.8039
+S025,uji,benar,Suku Kata,SO,-,S025_Konsonan_SO.npy,G01_Konsonan_SO.npy,0.9376
+S025,uji,benar,Suku Kata,SU,-,S025_Konsonan_SU.npy,G01_Konsonan_SU.npy,0.7596
+S025,uji,benar,Suku Kata,TA,-,S025_Konsonan_TA.npy,G01_Konsonan_TA.npy,0.9623
+S025,uji,benar,Suku Kata,TE,-,S025_Konsonan_TE.npy,G01_Konsonan_TE.npy,0.9487
+S025,uji,benar,Suku Kata,TI,-,S025_Konsonan_TI.npy,G01_Konsonan_TI.npy,0.9594
+S025,uji,benar,Suku Kata,TO,-,S025_Konsonan_TO.npy,G01_Konsonan_TO.npy,0.9626
+S025,uji,benar,Suku Kata,TU,-,S025_Konsonan_TU.npy,G01_Konsonan_TU.npy,0.9675
+S025,uji,benar,Suku Kata,WA,-,S025_Konsonan_WA.npy,G01_Konsonan_WA.npy,0.8439
+S025,uji,benar,Suku Kata,WE,-,S025_Konsonan_WE.npy,G01_Konsonan_WE.npy,0.8372
+S025,uji,benar,Suku Kata,WI,-,S025_Konsonan_WI.npy,G01_Konsonan_WI.npy,0.9031
+S025,uji,benar,Suku Kata,WO,-,S025_Konsonan_WO.npy,G01_Konsonan_WO.npy,0.952
+S025,uji,benar,Suku Kata,WU,-,S025_Konsonan_WU.npy,G01_Konsonan_WU.npy,0.9159
+S025,uji,benar,Suku Kata,YA,-,S025_Konsonan_YA.npy,G01_Konsonan_YA.npy,0.8667
+S025,uji,benar,Suku Kata,YE,-,S025_Konsonan_YE.npy,G01_Konsonan_YE.npy,0.8645
+S025,uji,benar,Suku Kata,YI,-,S025_Konsonan_YI.npy,G01_Konsonan_YI.npy,0.8511
+S025,uji,benar,Suku Kata,YO,-,S025_Konsonan_YO.npy,G01_Konsonan_YO.npy,0.9392
+S025,uji,benar,Suku Kata,YU,-,S025_Konsonan_YU.npy,G01_Konsonan_YU.npy,0.849
+S025,uji,benar,Suku Kata,ZA,-,S025_Konsonan_ZA.npy,G01_Konsonan_ZA.npy,0.9094
+S025,uji,benar,Suku Kata,ZE,-,S025_Konsonan_ZE.npy,G01_Konsonan_ZE.npy,0.8513
+S025,uji,benar,Suku Kata,ZI,-,S025_Konsonan_ZI.npy,G01_Konsonan_ZI.npy,0.926
+S025,uji,benar,Suku Kata,ZO,-,S025_Konsonan_ZO.npy,G01_Konsonan_ZO.npy,0.9581
+S025,uji,benar,Suku Kata,ZU,-,S025_Konsonan_ZU.npy,G01_Konsonan_ZU.npy,0.9156
+S024,uji,benar,Kata Dasar,BUKU,BU-KU,S024_Konsonan_BU.npy & S024_Konsonan_KU.npy,G01_Konsonan_BU.npy & G01_Konsonan_KU.npy,0.9594
+S024,uji,benar,Kata Dasar,BOLA,BO-LA,S024_Konsonan_BO.npy & S024_Konsonan_LA.npy,G01_Konsonan_BO.npy & G01_Konsonan_LA.npy,0.9509
+S024,uji,benar,Kata Dasar,BAJU,BA-JU,S024_Konsonan_BA.npy & S024_Konsonan_JU.npy,G01_Konsonan_BA.npy & G01_Konsonan_JU.npy,0.9674
+S024,uji,benar,Kata Dasar,KAKI,KA-KI,S024_Konsonan_KA.npy & S024_Konsonan_KI.npy,G01_Konsonan_KA.npy & G01_Konsonan_KI.npy,0.9439
+S024,uji,benar,Kata Dasar,KUKU,KU-KU,S024_Konsonan_KU.npy & S024_Konsonan_KU.npy,G01_Konsonan_KU.npy & G01_Konsonan_KU.npy,0.9534
+S024,uji,benar,Kata Dasar,KACA,KA-CA,S024_Konsonan_KA.npy & S024_Konsonan_CA.npy,G01_Konsonan_KA.npy & G01_Konsonan_CA.npy,0.9602
+S024,uji,benar,Kata Dasar,KAYU,KA-YU,S024_Konsonan_KA.npy & S024_Konsonan_YU.npy,G01_Konsonan_KA.npy & G01_Konsonan_YU.npy,0.8848
+S024,uji,benar,Kata Dasar,MATA,MA-TA,S024_Konsonan_MA.npy & S024_Konsonan_TA.npy,G01_Konsonan_MA.npy & G01_Konsonan_TA.npy,0.941
+S024,uji,benar,Kata Dasar,MEJA,ME-JA,S024_Konsonan_ME.npy & S024_Konsonan_JA.npy,G01_Konsonan_ME.npy & G01_Konsonan_JA.npy,0.878
+S024,uji,benar,Kata Dasar,MAMA,MA-MA,S024_Konsonan_MA.npy & S024_Konsonan_MA.npy,G01_Konsonan_MA.npy & G01_Konsonan_MA.npy,0.9613
+S024,uji,benar,Kata Dasar,SUSU,SU-SU,S024_Konsonan_SU.npy & S024_Konsonan_SU.npy,G01_Konsonan_SU.npy & G01_Konsonan_SU.npy,0.9436
+S024,uji,benar,Kata Dasar,SAPI,SA-PI,S024_Konsonan_SA.npy & S024_Konsonan_PI.npy,G01_Konsonan_SA.npy & G01_Konsonan_PI.npy,0.9249
+S024,uji,benar,Kata Dasar,SATU,SA-TU,S024_Konsonan_SA.npy & S024_Konsonan_TU.npy,G01_Konsonan_SA.npy & G01_Konsonan_TU.npy,0.9227
+S024,uji,benar,Kata Dasar,LIMA,LI-MA,S024_Konsonan_LI.npy & S024_Konsonan_MA.npy,G01_Konsonan_LI.npy & G01_Konsonan_MA.npy,0.9322
+S024,uji,benar,Kata Dasar,ROTI,RO-TI,S024_Konsonan_RO.npy & S024_Konsonan_TI.npy,G01_Konsonan_RO.npy & G01_Konsonan_TI.npy,0.927
+S024,uji,benar,Kata Dasar,BACA,BA-CA,S024_Konsonan_BA.npy & S024_Konsonan_CA.npy,G01_Konsonan_BA.npy & G01_Konsonan_CA.npy,0.9646
+S024,uji,benar,Kata Dasar,TULIS,TU-LI-S,S024_Konsonan_TU.npy & S024_Konsonan_LI.npy & S024_Abjad_S.npy,G01_Konsonan_TU.npy & G01_Konsonan_LI.npy & G01_Abjad_S.npy,0.9405
+S024,uji,benar,Kata Dasar,JALAN,JA-LA-N,S024_Konsonan_JA.npy & S024_Konsonan_LA.npy & S024_Abjad_N.npy,G01_Konsonan_JA.npy & G01_Konsonan_LA.npy & G01_Abjad_N.npy,0.956
+S024,uji,benar,Kata Dasar,LARI,LA-RI,S024_Konsonan_LA.npy & S024_Konsonan_RI.npy,G01_Konsonan_LA.npy & G01_Konsonan_RI.npy,0.888
+S024,uji,benar,Kata Dasar,DUDUK,DU-DU-K,S024_Konsonan_DU.npy & S024_Konsonan_DU.npy & S024_Abjad_K.npy,G01_Konsonan_DU.npy & G01_Konsonan_DU.npy & G01_Abjad_K.npy,0.9604
+S024,uji,benar,Kata Dasar,TIDUR,TI-DU-R,S024_Konsonan_TI.npy & S024_Konsonan_DU.npy & S024_Abjad_R.npy,G01_Konsonan_TI.npy & G01_Konsonan_DU.npy & G01_Abjad_R.npy,0.9445
+S024,uji,benar,Kata Dasar,MASAK,MA-SA-K,S024_Konsonan_MA.npy & S024_Konsonan_SA.npy & S024_Abjad_K.npy,G01_Konsonan_MA.npy & G01_Konsonan_SA.npy & G01_Abjad_K.npy,0.9352
+S024,uji,benar,Kata Dasar,MANDI,MA-N-DI,S024_Konsonan_MA.npy & S024_Abjad_N.npy & S024_Konsonan_DI.npy,G01_Konsonan_MA.npy & G01_Abjad_N.npy & G01_Konsonan_DI.npy,0.9633
+S024,uji,benar,Kata Dasar,CUCI,CU-CI,S024_Konsonan_CU.npy & S024_Konsonan_CI.npy,G01_Konsonan_CU.npy & G01_Konsonan_CI.npy,0.9532
+S024,uji,benar,Kata Dasar,BUKA,BU-KA,S024_Konsonan_BU.npy & S024_Konsonan_KA.npy,G01_Konsonan_BU.npy & G01_Konsonan_KA.npy,0.9634
+S024,uji,benar,Kata Dasar,TUTUP,TU-TU-P,S024_Konsonan_TU.npy & S024_Konsonan_TU.npy & S024_Abjad_P.npy,G01_Konsonan_TU.npy & G01_Konsonan_TU.npy & G01_Abjad_P.npy,0.9501
+S025,uji,benar,Kata Dasar,BUKU,BU-KU,S025_Konsonan_BU.npy & S025_Konsonan_KU.npy,G01_Konsonan_BU.npy & G01_Konsonan_KU.npy,0.9445
+S025,uji,benar,Kata Dasar,BOLA,BO-LA,S025_Konsonan_BO.npy & S025_Konsonan_LA.npy,G01_Konsonan_BO.npy & G01_Konsonan_LA.npy,0.964
+S025,uji,benar,Kata Dasar,BAJU,BA-JU,S025_Konsonan_BA.npy & S025_Konsonan_JU.npy,G01_Konsonan_BA.npy & G01_Konsonan_JU.npy,0.9616
+S025,uji,benar,Kata Dasar,KAKI,KA-KI,S025_Konsonan_KA.npy & S025_Konsonan_KI.npy,G01_Konsonan_KA.npy & G01_Konsonan_KI.npy,0.9456
+S025,uji,benar,Kata Dasar,KUKU,KU-KU,S025_Konsonan_KU.npy & S025_Konsonan_KU.npy,G01_Konsonan_KU.npy & G01_Konsonan_KU.npy,0.9358
+S025,uji,benar,Kata Dasar,KACA,KA-CA,S025_Konsonan_KA.npy & S025_Konsonan_CA.npy,G01_Konsonan_KA.npy & G01_Konsonan_CA.npy,0.9568
+S025,uji,benar,Kata Dasar,KAYU,KA-YU,S025_Konsonan_KA.npy & S025_Konsonan_YU.npy,G01_Konsonan_KA.npy & G01_Konsonan_YU.npy,0.9004
+S025,uji,benar,Kata Dasar,MATA,MA-TA,S025_Konsonan_MA.npy & S025_Konsonan_TA.npy,G01_Konsonan_MA.npy & G01_Konsonan_TA.npy,0.9538
+S025,uji,benar,Kata Dasar,MEJA,ME-JA,S025_Konsonan_ME.npy & S025_Konsonan_JA.npy,G01_Konsonan_ME.npy & G01_Konsonan_JA.npy,0.8775
+S025,uji,benar,Kata Dasar,MAMA,MA-MA,S025_Konsonan_MA.npy & S025_Konsonan_MA.npy,G01_Konsonan_MA.npy & G01_Konsonan_MA.npy,0.9453
+S025,uji,benar,Kata Dasar,SUSU,SU-SU,S025_Konsonan_SU.npy & S025_Konsonan_SU.npy,G01_Konsonan_SU.npy & G01_Konsonan_SU.npy,0.7596
+S025,uji,benar,Kata Dasar,SAPI,SA-PI,S025_Konsonan_SA.npy & S025_Konsonan_PI.npy,G01_Konsonan_SA.npy & G01_Konsonan_PI.npy,0.8608
+S025,uji,benar,Kata Dasar,SATU,SA-TU,S025_Konsonan_SA.npy & S025_Konsonan_TU.npy,G01_Konsonan_SA.npy & G01_Konsonan_TU.npy,0.8731
+S025,uji,benar,Kata Dasar,LIMA,LI-MA,S025_Konsonan_LI.npy & S025_Konsonan_MA.npy,G01_Konsonan_LI.npy & G01_Konsonan_MA.npy,0.9479
+S025,uji,benar,Kata Dasar,ROTI,RO-TI,S025_Konsonan_RO.npy & S025_Konsonan_TI.npy,G01_Konsonan_RO.npy & G01_Konsonan_TI.npy,0.9583
+S025,uji,benar,Kata Dasar,BACA,BA-CA,S025_Konsonan_BA.npy & S025_Konsonan_CA.npy,G01_Konsonan_BA.npy & G01_Konsonan_CA.npy,0.9602
+S025,uji,benar,Kata Dasar,TULIS,TU-LI-S,S025_Konsonan_TU.npy & S025_Konsonan_LI.npy & S025_Abjad_S.npy,G01_Konsonan_TU.npy & G01_Konsonan_LI.npy & G01_Abjad_S.npy,0.9432
+S025,uji,benar,Kata Dasar,JALAN,JA-LA-N,S025_Konsonan_JA.npy & S025_Konsonan_LA.npy & S025_Abjad_N.npy,G01_Konsonan_JA.npy & G01_Konsonan_LA.npy & G01_Abjad_N.npy,0.9209
+S025,uji,benar,Kata Dasar,LARI,LA-RI,S025_Konsonan_LA.npy & S025_Konsonan_RI.npy,G01_Konsonan_LA.npy & G01_Konsonan_RI.npy,0.8773
+S025,uji,benar,Kata Dasar,DUDUK,DU-DU-K,S025_Konsonan_DU.npy & S025_Konsonan_DU.npy & S025_Abjad_K.npy,G01_Konsonan_DU.npy & G01_Konsonan_DU.npy & G01_Abjad_K.npy,0.9597
+S025,uji,benar,Kata Dasar,TIDUR,TI-DU-R,S025_Konsonan_TI.npy & S025_Konsonan_DU.npy & S025_Abjad_R.npy,G01_Konsonan_TI.npy & G01_Konsonan_DU.npy & G01_Abjad_R.npy,0.9582
+S025,uji,benar,Kata Dasar,MASAK,MA-SA-K,S025_Konsonan_MA.npy & S025_Konsonan_SA.npy & S025_Abjad_K.npy,G01_Konsonan_MA.npy & G01_Konsonan_SA.npy & G01_Abjad_K.npy,0.8956
+S025,uji,benar,Kata Dasar,MANDI,MA-N-DI,S025_Konsonan_MA.npy & S025_Abjad_N.npy & S025_Konsonan_DI.npy,G01_Konsonan_MA.npy & G01_Abjad_N.npy & G01_Konsonan_DI.npy,0.9226
+S025,uji,benar,Kata Dasar,CUCI,CU-CI,S025_Konsonan_CU.npy & S025_Konsonan_CI.npy,G01_Konsonan_CU.npy & G01_Konsonan_CI.npy,0.9638
+S025,uji,benar,Kata Dasar,BUKA,BU-KA,S025_Konsonan_BU.npy & S025_Konsonan_KA.npy,G01_Konsonan_BU.npy & G01_Konsonan_KA.npy,0.9525
+S025,uji,benar,Kata Dasar,TUTUP,TU-TU-P,S025_Konsonan_TU.npy & S025_Konsonan_TU.npy & S025_Abjad_P.npy,G01_Konsonan_TU.npy & G01_Konsonan_TU.npy & G01_Abjad_P.npy,0.9647
+,,,,,,,,
+S024,uji,salah,Abjad,N,-,S024_Abjad_N.npy,G01_Abjad_N.npy,0.934
+S024,uji,salah,Abjad,Q,-,S024_Abjad_Q.npy,G01_Abjad_Q.npy,0.906
+S024,uji,salah,Abjad,R,-,S024_Abjad_R.npy,G01_Abjad_R.npy,0.9356
+S024,uji,salah,Abjad,S,-,S024_Abjad_S.npy,G01_Abjad_S.npy,0.9636
+S025,uji,salah,Abjad,K,-,S025_Abjad_K.npy,G01_Abjad_K.npy,0.957
+S025,uji,salah,Abjad,P,-,S025_Abjad_P.npy,G01_Abjad_P.npy,0.8814
+S024,uji,salah,Suku Kata,BA,-,S024_Konsonan_BA.npy,G01_Konsonan_BA.npy,0.9302
+S024,uji,salah,Suku Kata,BO,-,S024_Konsonan_BO.npy,G01_Konsonan_BO.npy,0.8758
+S024,uji,salah,Suku Kata,BU,-,S024_Konsonan_BU.npy,G01_Konsonan_BU.npy,0.9418
+S024,uji,salah,Suku Kata,CA,-,S024_Konsonan_CA.npy,G01_Konsonan_CA.npy,0.9518
+S024,uji,salah,Suku Kata,CU,-,S024_Konsonan_CU.npy,G01_Konsonan_CU.npy,0.9119
+S024,uji,salah,Suku Kata,JU,-,S024_Konsonan_JU.npy,G01_Konsonan_JU.npy,0.9531
+S024,uji,salah,Suku Kata,KA,-,S024_Konsonan_KA.npy,G01_Konsonan_KA.npy,0.9624
+S024,uji,salah,Suku Kata,KI,-,S024_Konsonan_KI.npy,G01_Konsonan_KI.npy,0.9399
+S024,uji,salah,Suku Kata,KU,-,S024_Konsonan_KU.npy,G01_Konsonan_KU.npy,0.9396
+S024,uji,salah,Suku Kata,LA,-,S024_Konsonan_LA.npy,G01_Konsonan_LA.npy,0.9535
+S024,uji,salah,Suku Kata,MA,-,S024_Konsonan_MA.npy,G01_Konsonan_MA.npy,0.9647
+S024,uji,salah,Suku Kata,ME,-,S024_Konsonan_ME.npy,G01_Konsonan_ME.npy,0.9366
+S024,uji,salah,Suku Kata,TA,-,S024_Konsonan_TA.npy,G01_Konsonan_TA.npy,0.9557
+S024,uji,salah,Suku Kata,YU,-,S024_Konsonan_YU.npy,G01_Konsonan_YU.npy,0.9654
+S025,uji,salah,Suku Kata,CI,-,S025_Konsonan_CI.npy,G01_Konsonan_CI.npy,0.9375
+S025,uji,salah,Suku Kata,DI,-,S025_Konsonan_DI.npy,G01_Konsonan_DI.npy,0.9366
+S025,uji,salah,Suku Kata,DU,-,S025_Konsonan_DU.npy,G01_Konsonan_DU.npy,0.9268
+S025,uji,salah,Suku Kata,JA,-,S025_Konsonan_JA.npy,G01_Konsonan_JA.npy,0.7675
+S025,uji,salah,Suku Kata,LI,-,S025_Konsonan_LI.npy,G01_Konsonan_LI.npy,0.8929
+S025,uji,salah,Suku Kata,PI,-,S025_Konsonan_PI.npy,G01_Konsonan_PI.npy,0.8146
+S025,uji,salah,Suku Kata,RA,-,S025_Konsonan_RA.npy,G01_Konsonan_RA.npy,0.951
+S025,uji,salah,Suku Kata,RI,-,S025_Konsonan_RI.npy,G01_Konsonan_RI.npy,0.8371
+S025,uji,salah,Suku Kata,RO,-,S025_Konsonan_RO.npy,G01_Konsonan_RO.npy,0.9377
+S025,uji,salah,Suku Kata,SA,-,S025_Konsonan_SA.npy,G01_Konsonan_SA.npy,0.9605
+S025,uji,salah,Suku Kata,SU,-,S025_Konsonan_SU.npy,G01_Konsonan_SU.npy,0.78
+S025,uji,salah,Suku Kata,TI,-,S025_Konsonan_TI.npy,G01_Konsonan_TI.npy,0.9251
+S025,uji,salah,Suku Kata,TU,-,S025_Konsonan_TU.npy,G01_Konsonan_TU.npy,0.8841
+S025,uji,salah,Suku Kata,WA,-,S025_Konsonan_WA.npy,G01_Konsonan_WA.npy,0.9349
+S024,uji,salah,Kata Dasar,BUKU,BU-KU,S024_Konsonan_BU.npy & S024_Konsonan_KU.npy,G01_Konsonan_BU.npy & G01_Konsonan_KU.npy,0.9407
+S024,uji,salah,Kata Dasar,BOLA,BO-LA,S024_Konsonan_BO.npy & S024_Konsonan_LA.npy,G01_Konsonan_BO.npy & G01_Konsonan_LA.npy,0.9146
+S024,uji,salah,Kata Dasar,BAJU,BA-JU,S024_Konsonan_BA.npy & S024_Konsonan_JU.npy,G01_Konsonan_BA.npy & G01_Konsonan_JU.npy,0.9416
+S024,uji,salah,Kata Dasar,KAKI,KA-KI,S024_Konsonan_KA.npy & S024_Konsonan_KI.npy,G01_Konsonan_KA.npy & G01_Konsonan_KI.npy,0.9511
+S024,uji,salah,Kata Dasar,KUKU,KU-KU,S024_Konsonan_KU.npy & S024_Konsonan_KU.npy,G01_Konsonan_KU.npy & G01_Konsonan_KU.npy,0.9396
+S024,uji,salah,Kata Dasar,KACA,KA-CA,S024_Konsonan_KA.npy & S024_Konsonan_CA.npy,G01_Konsonan_KA.npy & G01_Konsonan_CA.npy,0.9571
+S024,uji,salah,Kata Dasar,KAYU,KA-YU,S024_Konsonan_KA.npy & S024_Konsonan_YU.npy,G01_Konsonan_KA.npy & G01_Konsonan_YU.npy,0.9639
+S024,uji,salah,Kata Dasar,MATA,MA-TA,S024_Konsonan_MA.npy & S024_Konsonan_TA.npy,G01_Konsonan_MA.npy & G01_Konsonan_TA.npy,0.9602
+S024,uji,salah,Kata Dasar,MAMA,MA-MA,S024_Konsonan_MA.npy & S024_Konsonan_MA.npy,G01_Konsonan_MA.npy & G01_Konsonan_MA.npy,0.9647
+S024,uji,salah,Kata Dasar,BACA,BA-CA,S024_Konsonan_BA.npy & S024_Konsonan_CA.npy,G01_Konsonan_BA.npy & G01_Konsonan_CA.npy,0.941
+S024,uji,salah,Kata Dasar,BUKA,BU-KA,S024_Konsonan_BU.npy & S024_Konsonan_KA.npy,G01_Konsonan_BU.npy & G01_Konsonan_KA.npy,0.9521
+S025,uji,salah,Kata Dasar,SUSU,SU-SU,S025_Konsonan_SU.npy & S025_Konsonan_SU.npy,G01_Konsonan_SU.npy & G01_Konsonan_SU.npy,0.78
+S025,uji,salah,Kata Dasar,SAPI,SA-PI,S025_Konsonan_SA.npy & S025_Konsonan_PI.npy,G01_Konsonan_SA.npy & G01_Konsonan_PI.npy,0.8876
+S025,uji,salah,Kata Dasar,SATU,SA-TU,S025_Konsonan_SA.npy & S025_Konsonan_TU.npy,G01_Konsonan_SA.npy & G01_Konsonan_TU.npy,0.9223
+S025,uji,salah,Kata Dasar,ROTI,RO-TI,S025_Konsonan_RO.npy & S025_Konsonan_TI.npy,G01_Konsonan_RO.npy & G01_Konsonan_TI.npy,0.9314
+S025,uji,salah,Kata Dasar,DUDUK,DU-DU-K,S025_Konsonan_DU.npy & S025_Konsonan_DU.npy & S025_Abjad_K.npy,G01_Konsonan_DU.npy & G01_Konsonan_DU.npy & G01_Abjad_K.npy,0.9369
+S025,uji,salah,Kata Dasar,TUTUP,TU-TU-P,S025_Konsonan_TU.npy & S025_Konsonan_TU.npy & S025_Abjad_P.npy,G01_Konsonan_TU.npy & G01_Konsonan_TU.npy & G01_Abjad_P.npy,0.8832
